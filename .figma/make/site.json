@@ -1,0 +1,11 @@
+{
+  "title": "Edosmart.doc",
+  "description": "Manage school operations with an Arabic-first dashboard for academics, scheduling, exams, finance, attendance, messaging, and student records.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
